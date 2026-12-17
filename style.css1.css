@@ -1,23 +1,51 @@
-<!doctype html>
-<html>
-<head>
-<meta charset="utf-8">
-<title>index.html</title>
-<link href="style.css" rel="stylesheet" type="text/css">
-</head>
+@charset "utf-8";
 
-<body>
-<nav>
-	  <li><a href="#home">Home</a></li>
-	  <li><a href="#Apps">Projects</a></li>
-</nav>
-<h1> <center> <em><strong>   </strong></em>Mariam's Projects </center> </h1>
-</body>
-	<iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/686882q9-zTNq-211b-IbIF-vTI6q26z98TI/embed?nosource"></iframe>
-	
-	<iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/9b1889ca-492d-4fec-a5e3-f628541e556a/embed"></iframe>
-	
-	<iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/bbb273ae-7a37-4da0-94fd-3b65a8a70487/embed"></iframe>
-	
-	<iframe width="392" height="620" style="border: 0px;" src="https://studio.code.org/projects/applab/8b2f9b61-e36b-4a32-8f46-20c2949b7f60/embed"></iframe>
-</html>
+body{
+	background-color: lightpink;
+}
+
+h1 {
+	color: floralwhite;
+	text-decoration-line: overline;
+	text-decoration-line: white;
+	font-style: oblique;
+		color: white;
+  text-shadow: 1px 1px 2px lightpink, 0 0 25px beige, 0 0 5px white;
+}
+img{
+	border-radius:50%;
+}
+
+nav {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  border: 1px solid #e7e7e7;
+  background-color: #f3f3f3
+}
+
+nav li {
+  float: left;
+}
+
+nav li a {
+  display: block;
+  color: dimgray;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: #111111;
+}
+
+nav li {
+  float: left;
+  border-right: 1px solid #bbbbbb;
+}
+
+nav li:last-child {
+  border-right: none;
+}
